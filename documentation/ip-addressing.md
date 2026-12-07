@@ -38,7 +38,7 @@ allocated IPv4 addresses:
 
 ## Evidence
 
-- [DHCP Bindings](../screenshots/03-dhcp-bindings.png)
+- [DHCP Bindings](../screenshots/03-dhcp-binding.png)
 - [PC Configuration](../screenshots/05-pc-ip-configuration.png)
 
 Note: DHCP addresses may change when leases
